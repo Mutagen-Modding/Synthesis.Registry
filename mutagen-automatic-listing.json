@@ -5699,7 +5699,7 @@
     {
       "Patchers": [
         {
-          "ProjectPath": "Tests/NPC Plugin Chooser 2.Tests.csproj",
+          "ProjectPath": "NPC Plugin Chooser 2.csproj",
           "IncludedLibraries": [
             "Skyrim"
           ]
@@ -5708,8 +5708,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/63175798?s=40\u0026v=4",
       "User": "Piranha91",
       "Repository": "NPC-Plugin-Chooser-2",
-      "Sha": "96ba7c427803721f39cdf254bee09443bea90eb6",
-      "LastUpdatedRunNumber": 60293
+      "Sha": "baa48869928bcff6932806acc5ec52042972c654",
+      "LastUpdatedRunNumber": 60295
     },
     {
       "Patchers": [
