@@ -5026,8 +5026,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/42224588?s=40\u0026v=4",
       "User": "marthofdoom",
       "Repository": "MFO",
-      "Sha": "bb8b3ff5edf03cc0c894ac15b1c71267703e588d",
-      "LastUpdatedRunNumber": 60299
+      "Sha": "80355ac0b18da6388d259fe024c7b6fa37cd201b",
+      "LastUpdatedRunNumber": 60300
     },
     {
       "Patchers": [
@@ -5699,7 +5699,7 @@
     {
       "Patchers": [
         {
-          "ProjectPath": "NPC Plugin Chooser 2.csproj",
+          "ProjectPath": "Tests/NPC Plugin Chooser 2.Tests.csproj",
           "IncludedLibraries": [
             "Skyrim"
           ]
@@ -5708,8 +5708,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/63175798?s=40\u0026v=4",
       "User": "Piranha91",
       "Repository": "NPC-Plugin-Chooser-2",
-      "Sha": "acb07387b2336a2230cbcb616b67330a2dbfcc99",
-      "LastUpdatedRunNumber": 60297
+      "Sha": "fd63760a8153f88ea131b62747434fb808efe9a4",
+      "LastUpdatedRunNumber": 60300
     },
     {
       "Patchers": [
