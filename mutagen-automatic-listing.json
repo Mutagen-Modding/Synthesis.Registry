@@ -5708,8 +5708,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/63175798?s=40\u0026v=4",
       "User": "Piranha91",
       "Repository": "NPC-Plugin-Chooser-2",
-      "Sha": "3ff2fcd14ecd8f171b2432245d9188f783ffc272",
-      "LastUpdatedRunNumber": 60303
+      "Sha": "fe5d0384aff1b02171e43810f4db33c3f12bf6dc",
+      "LastUpdatedRunNumber": 60305
     },
     {
       "Patchers": [
@@ -8929,34 +8929,12 @@
       "LastUpdatedRunNumber": 59080
     },
     {
-      "Patchers": [
-        {
-          "Customization": {
-            "Nickname": "TokcDK/SynAutomaticPerks",
-            "Visibility": "Visible",
-            "OneLineDescription": "Synthesis implementation of ASIS AutomaticPerks patcher with additional features and fixes",
-            "LongDescription": "Adds additional perks for npcs around Skyrim.\nUse npc stats to set valid perks and because is more correct will be to move the patcher after any other patchers that changing npc stats.\nIt using not only native settings but also ASIS ini files. When file \\Data\\SkyProc Patchers\\ASIS\\AutomaticPerks.ini is exist, parameters from it will be read from into settings before patching.\n\nUse only one Synthesis or ASIS patcher.\n\nOriginal ASIS patcher LE - https://nexusmods.com/skyrim/mods/18436\nASIS Improved ini - https://www.nexusmods.com/skyrim/mods/53047\nAutomatic spells - https://github.com/TokcDK/SynAutomaticSpells",
-            "PreferredAutoVersioning": "Default",
-            "RequiredMods": [],
-            "TargetedReleases": [
-              "SkyrimLE",
-              "SkyrimSE",
-              "SkyrimVR",
-              "EnderalLE",
-              "EnderalSE"
-            ]
-          },
-          "ProjectPath": "SynAutomaticPerks/SynAutomaticPerks.csproj",
-          "IncludedLibraries": [
-            "Skyrim"
-          ]
-        }
-      ],
+      "Patchers": [],
       "AvatarURL": "https://avatars.githubusercontent.com/u/5264340?s=40\u0026v=4",
       "User": "TokcDK",
       "Repository": "SynAutomaticPerks",
-      "Sha": "f4a1be06b80453beab1a833e52f2af47033612eb",
-      "LastUpdatedRunNumber": 59081
+      "Sha": "c379e88d1ec0bd3fb3cb32c56d8dd1c8f1333a13",
+      "LastUpdatedRunNumber": 60305
     },
     {
       "Patchers": [
