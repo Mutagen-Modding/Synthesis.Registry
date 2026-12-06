@@ -1885,6 +1885,117 @@
     {
       "Patchers": [
         {
+          "ProjectPath": "tools/fix/BeastRebuild/BeastRebuild.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/recreate/ClassicPlugins/ClassicPlugins.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/fix/DynDOLODMessages/DynDOLODMessages.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "plugins/elder-souls-death/patcher/ElderSoulsDeath.Cli/ElderSoulsDeath.Cli.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "plugins/elder-souls-death/patcher/ElderSoulsDeath.Patching/ElderSoulsDeath.Patching.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "plugins/elder-souls-death/patcher/ElderSoulsDeath.Tests/ElderSoulsDeath.Tests.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/fix/GroupBVerify/GroupBVerify.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/recreate/death/GuardRecords/GuardRecords.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/audit/landscape_seams.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/dev/MonsterVisualLinks/MonsterVisualLinks.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/recreate/es-ui/Plugin/Plugin.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/fix/monsters/Records/Records.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/fix/rom/RomBackport/RomBackport.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/fix/serana/SeranaRebase/SeranaRebase.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/upgrade/StaleForwards/StaleForwards.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/audit/TreePlacementPatch/TreePlacementPatch.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/fix/UpdateEsmCollisions/UpdateEsmCollisions.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/556678?s=40\u0026v=4",
+      "User": "jdsmith2816",
+      "Repository": "eldersouls",
+      "Sha": "f21e0733ec88b93a0b7e54b6dc0828e8012ba4ea",
+      "LastUpdatedRunNumber": 60312
+    },
+    {
+      "Patchers": [
+        {
           "Customization": {
             "Nickname": "ELE Patcher",
             "Visibility": "Visible",
@@ -6784,8 +6895,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/76794313?s=40\u0026v=4",
       "User": "Ingvion",
       "Repository": "reproccer-evolved",
-      "Sha": "1d5563ee16e31c9c642851111dda858343d72dfc",
-      "LastUpdatedRunNumber": 60307
+      "Sha": "a4ad8fbe233577f7fe51fd748fbd7902f01d0027",
+      "LastUpdatedRunNumber": 60312
     },
     {
       "Patchers": [
