@@ -1885,13 +1885,7 @@
     {
       "Patchers": [
         {
-          "ProjectPath": "tools/facegen/AuditLoader/AuditLoader.csproj",
-          "IncludedLibraries": [
-            "Skyrim"
-          ]
-        },
-        {
-          "ProjectPath": "tools/recreate/ClassicPlugins/ClassicPlugins.csproj",
+          "ProjectPath": "tools/fix/BeastRebuild/BeastRebuild.csproj",
           "IncludedLibraries": [
             "Skyrim"
           ]
@@ -1996,8 +1990,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/556678?s=40\u0026v=4",
       "User": "jdsmith2816",
       "Repository": "eldersouls",
-      "Sha": "9b6ae221ebc9de9ae0862701ca33612aecb2cce7",
-      "LastUpdatedRunNumber": 60314
+      "Sha": "03a4be334d9249e9bc702daf44de72efb1338069",
+      "LastUpdatedRunNumber": 60315
     },
     {
       "Patchers": [
@@ -5143,8 +5137,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/42224588?s=40\u0026v=4",
       "User": "marthofdoom",
       "Repository": "MFO",
-      "Sha": "e0bd197effc7ec7f11bf3860b763896dbf7ca0b2",
-      "LastUpdatedRunNumber": 60302
+      "Sha": "2ffda51ccc47ca228f16c98a02e0669e3fbb78b9",
+      "LastUpdatedRunNumber": 60315
     },
     {
       "Patchers": [
