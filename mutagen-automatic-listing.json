@@ -1885,6 +1885,12 @@
     {
       "Patchers": [
         {
+          "ProjectPath": "tools/facegen/AuditLoader/AuditLoader.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
           "ProjectPath": "tools/recreate/ClassicPlugins/ClassicPlugins.csproj",
           "IncludedLibraries": [
             "Skyrim"
@@ -1990,8 +1996,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/556678?s=40\u0026v=4",
       "User": "jdsmith2816",
       "Repository": "eldersouls",
-      "Sha": "f6a41d2520c13b2fa8b4c952b34bbc80b6694493",
-      "LastUpdatedRunNumber": 60313
+      "Sha": "9b6ae221ebc9de9ae0862701ca33612aecb2cce7",
+      "LastUpdatedRunNumber": 60314
     },
     {
       "Patchers": [
