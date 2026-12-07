@@ -1885,12 +1885,6 @@
     {
       "Patchers": [
         {
-          "ProjectPath": "tools/fix/BeastRebuild/BeastRebuild.csproj",
-          "IncludedLibraries": [
-            "Skyrim"
-          ]
-        },
-        {
           "ProjectPath": "tools/recreate/ClassicPlugins/ClassicPlugins.csproj",
           "IncludedLibraries": [
             "Skyrim"
@@ -1928,6 +1922,12 @@
         },
         {
           "ProjectPath": "tools/recreate/death/GuardRecords/GuardRecords.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        },
+        {
+          "ProjectPath": "tools/fix/LalanoahFace/LalanoahFace.csproj",
           "IncludedLibraries": [
             "Skyrim"
           ]
@@ -1990,8 +1990,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/556678?s=40\u0026v=4",
       "User": "jdsmith2816",
       "Repository": "eldersouls",
-      "Sha": "f21e0733ec88b93a0b7e54b6dc0828e8012ba4ea",
-      "LastUpdatedRunNumber": 60312
+      "Sha": "f6a41d2520c13b2fa8b4c952b34bbc80b6694493",
+      "LastUpdatedRunNumber": 60313
     },
     {
       "Patchers": [
