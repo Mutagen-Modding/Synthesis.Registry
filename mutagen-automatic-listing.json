@@ -5061,8 +5061,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/42224588?s=40\u0026v=4",
       "User": "marthofdoom",
       "Repository": "MFO",
-      "Sha": "108b80681745a9ba3ca3984904036dd7129bde03",
-      "LastUpdatedRunNumber": 60318
+      "Sha": "29095a1c96f70858a082a2003ae1736168241c38",
+      "LastUpdatedRunNumber": 60326
     },
     {
       "Patchers": [
@@ -5743,8 +5743,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/63175798?s=40\u0026v=4",
       "User": "Piranha91",
       "Repository": "NPC-Plugin-Chooser-2",
-      "Sha": "57bf3c10d2b52c2e3bc6d1f2ab283075133e58a1",
-      "LastUpdatedRunNumber": 60322
+      "Sha": "bcbfa53ac5a0dc3908f93bc61b8ae71ca8985052",
+      "LastUpdatedRunNumber": 60326
     },
     {
       "Patchers": [
@@ -10926,60 +10926,20 @@
       "LastUpdatedRunNumber": 59145
     },
     {
-      "Patchers": [
-        {
-          "Customization": {
-            "Nickname": "Domek97/Throwing-Stuff-VR-Patcher",
-            "Visibility": "Visible",
-            "OneLineDescription": "Patches mods to work with More Interactive Objects - Throwing Things VR Port",
-            "LongDescription": "Adds destruction to any Potions/Poisons in your load order, and any items specified in ThrowStuff_KID.ini",
-            "PreferredAutoVersioning": "Default",
-            "RequiredMods": [
-              "ThrowStuff.esp"
-            ],
-            "TargetedReleases": [
-              "SkyrimVR"
-            ]
-          },
-          "ProjectPath": "ThrowingStuffVRPatcher/ThrowingStuffVRPatcher.csproj",
-          "IncludedLibraries": [
-            "Skyrim"
-          ]
-        }
-      ],
+      "Patchers": [],
       "AvatarURL": "https://avatars.githubusercontent.com/u/11063062?s=40\u0026amp;v=4",
       "User": "Domek97",
       "Repository": "Throwing-Stuff-VR-Patcher",
-      "Sha": "2ff89d91782bee527a42678ece8779168d5cb905",
-      "LastUpdatedRunNumber": 59145
+      "Sha": "94ced7b3df9097130eb73977e0c6e75508c716d4",
+      "LastUpdatedRunNumber": 60326
     },
     {
-      "Patchers": [
-        {
-          "Customization": {
-            "Nickname": "Domek97/ThrowingStuffVRPatcher",
-            "Visibility": "Visible",
-            "OneLineDescription": "Patches mods to work with More Interactive Objects - Throwing Things VR Port",
-            "LongDescription": "Adds destruction to any Potions/Poisons in your load order, and any items specified in ThrowStuff_KID.ini",
-            "PreferredAutoVersioning": "Default",
-            "RequiredMods": [
-              "ThrowStuff.esp"
-            ],
-            "TargetedReleases": [
-              "SkyrimVR"
-            ]
-          },
-          "ProjectPath": "ThrowingStuffVRPatcher/ThrowingStuffVRPatcher.csproj",
-          "IncludedLibraries": [
-            "Skyrim"
-          ]
-        }
-      ],
+      "Patchers": [],
       "AvatarURL": "https://avatars.githubusercontent.com/u/11063062?s=40\u0026v=4",
       "User": "Domek97",
       "Repository": "ThrowingStuffVRPatcher",
-      "Sha": "2ff89d91782bee527a42678ece8779168d5cb905",
-      "LastUpdatedRunNumber": 59085
+      "Sha": "94ced7b3df9097130eb73977e0c6e75508c716d4",
+      "LastUpdatedRunNumber": 60326
     },
     {
       "Patchers": [
