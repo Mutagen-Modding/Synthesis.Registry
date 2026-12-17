@@ -3373,7 +3373,7 @@
             "Nickname": "Growl Tweaks Updated",
             "Visibility": "Visible",
             "OneLineDescription": "Re-applies Growl Tweaks as a delta on the Growl version you actually have.",
-            "LongDescription": "Growl Tweaks (Nexus 31378) was last updated in June 2020 and works by replacing 19 Growl records outright, so anything Growl changed since then is discarded. This patcher keeps Growl\u0027s current records as the base and adds only what Tweaks contributes: extra perk entry points, extra spell effects, and the magnitudes that are the whole point of a tweak. Where both define the same slot, Growl wins unless the record is opted in. The result is recomputed every run, so a Growl update needs no manual work. Requires Growl and growltweak.esp enabled, with this patch loading after both.",
+            "LongDescription": "Keeps Growl\u0027s current records and adds only what Growl Tweaks contributes, so a Growl update needs no manual work. Requires Growl and growltweak.esp, with this patch loading after both.",
             "PreferredAutoVersioning": "Default",
             "RequiredMods": [
               "Growl - Werebeasts of Skyrim.esp",
@@ -3390,8 +3390,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/357495698?s=40\u0026v=4",
       "User": "VR3039x",
       "Repository": "GrowlTweaksUpdated",
-      "Sha": "94db625e905bf7b4ccd876b8a4b8227aaadbac8a",
-      "LastUpdatedRunNumber": 60323
+      "Sha": "f0e06599bdac9d8b89f4078dfad1554deca4ceb1",
+      "LastUpdatedRunNumber": 60334
     },
     {
       "Patchers": [
