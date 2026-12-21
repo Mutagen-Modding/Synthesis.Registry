@@ -388,6 +388,35 @@
       "LastUpdatedRunNumber": 59134
     },
     {
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "Ancano\u2019s Mantle",
+            "Visibility": "Visible",
+            "OneLineDescription": "Keep Ancano\u2019s College routines and his cloak.",
+            "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "CollegeOfWinterholdImmersive.esp",
+              "Cloaks\u0026Capes.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "AncanosMantle/AncanosMantle.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "AncanosMantle",
+      "Sha": "d4bb5a7f8c82d5019dd8c40aa4494188713e26d4",
+      "LastUpdatedRunNumber": 60352
+    },
+    {
       "Patchers": [],
       "AvatarURL": "https://avatars.githubusercontent.com/u/29686217?s=40\u0026v=4",
       "User": "dreadflopp",
@@ -831,6 +860,34 @@
       "Repository": "BetterQuestObjectivesPatcher",
       "Sha": "f8982fc72cdf432c952fa274f81fec999096f58e",
       "LastUpdatedRunNumber": 59076
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "Bijin Continuity",
+            "Visibility": "Visible",
+            "OneLineDescription": "Keep Bijin faces when equipment or AI plugins win the same actor.",
+            "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Bijin AIO.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "BijinContinuity/BijinContinuity.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "BijinContinuity",
+      "Sha": "be23f91deba61d7346d40712a6a245cc8221fa42",
+      "LastUpdatedRunNumber": 60352
     },
     {
       "Patchers": [
@@ -2978,6 +3035,14 @@
       "LastUpdatedRunNumber": 59137
     },
     {
+      "Patchers": [],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "FormAnchor",
+      "Sha": "947942effa2b5d7d7effc2c79dd8ee3d9449c67a",
+      "LastUpdatedRunNumber": 60352
+    },
+    {
       "Patchers": [
         {
           "Customization": {
@@ -3552,6 +3617,37 @@
       "Patchers": [
         {
           "Customization": {
+            "Nickname": "Hearthlight - Lux and JK\u2019s Sleeping Giant Inn",
+            "Visibility": "Visible",
+            "OneLineDescription": "Restores the Lux patch\u2019s interior settings at the Sleeping Giant Inn in Riverwood.",
+            "LongDescription": "Uses the complete Lux and JK inn cell header. Keeps placements and navmeshes. Check competing lighting or ownership changes before use. AI-generated preview.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Skyrim.esm",
+              "JK\u0027s Sleeping Giant Inn.esp",
+              "Lux.esp",
+              "Lux - JK\u0027s Sleeping Giant inn patch.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "InnCompatibility/InnCompatibility.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "Hearthlight",
+      "Sha": "c74bad4ac618d2159a498311fd32921476431079",
+      "LastUpdatedRunNumber": 60352
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
             "Nickname": "heightmap2",
             "Visibility": "Visible",
             "OneLineDescription": "",
@@ -3757,6 +3853,37 @@
       "Repository": "HighPolyHeadVampireFix",
       "Sha": "775033195acb8232d57fdb4ee4af205d945a2c88",
       "LastUpdatedRunNumber": 59079
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "Hillgrund Accord",
+            "Visibility": "Visible",
+            "OneLineDescription": "Restore the Hillgrund dialogue conditions and tomb lighting.",
+            "LongDescription": "AI-generated compatibility patcher for Skyrim Special Edition. Restore the Hillgrund dialogue conditions and tomb lighting. See the README for required sources and conflict handling.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Skyrim.esm",
+              "Unofficial Skyrim Special Edition Patch.esp",
+              "HillgrundSurvivor.esp",
+              "Lux - Water for ENB patch.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "HillgrundAccord/HillgrundAccord.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "HillgrundAccord",
+      "Sha": "4c2e0e9c5b79f57d8afffd33b6554e7ee9b51113",
+      "LastUpdatedRunNumber": 60352
     },
     {
       "Patchers": [
@@ -5061,8 +5188,36 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/42224588?s=40\u0026v=4",
       "User": "marthofdoom",
       "Repository": "MFO",
-      "Sha": "2b0def14d039c675ea70dfc607f9b65ed07d9ad4",
-      "LastUpdatedRunNumber": 60331
+      "Sha": "11a3ef6491b363fed725ed22238f7d2a417e6f91",
+      "LastUpdatedRunNumber": 60352
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "Mind and Manner",
+            "Visibility": "Visible",
+            "OneLineDescription": "Recover AI Overhaul routines that equipment or appearance plugins reverted.",
+            "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "AI Overhaul.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "MindAndManner/MindAndManner.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "MindAndManner",
+      "Sha": "01ccc944ecbb56a12acc2867ab485837b283a00f",
+      "LastUpdatedRunNumber": 60352
     },
     {
       "Patchers": [
@@ -5209,6 +5364,34 @@
       "Repository": "MortalEnemies-Patcher",
       "Sha": "383c65d74455177d25248a479b0b1696af52b93c",
       "LastUpdatedRunNumber": 59139
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "MortarAndPestle",
+            "Visibility": "Visible",
+            "OneLineDescription": "Merge selected Complete Alchemy \u0026 Cooking Overhaul records.",
+            "LongDescription": "A configurable Skyrim Special Edition compatibility patcher based on panthuncia\u2019s CACO Patcher. Select individual record categories in Synthesis. Includes AI-generated changes to validation and packaging.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Complete Alchemy \u0026 Cooking Overhaul.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "MortarAndPestle/MortarAndPestle.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "MortarAndPestle",
+      "Sha": "2d25b656df449ee246273d4978074ac8aa853a33",
+      "LastUpdatedRunNumber": 60352
     },
     {
       "Patchers": [
@@ -5749,8 +5932,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/63175798?s=40\u0026v=4",
       "User": "Piranha91",
       "Repository": "NPC-Plugin-Chooser-2",
-      "Sha": "49b6a9d2ce38482647a71622c66c237d9f77ca16",
-      "LastUpdatedRunNumber": 60327
+      "Sha": "3ba1dbdac6e77dbf5cb8fd3a31ebaf07d52e3b8b",
+      "LastUpdatedRunNumber": 60352
     },
     {
       "Patchers": [
@@ -8687,6 +8870,34 @@
       "Patchers": [
         {
           "Customization": {
+            "Nickname": "Staffwright",
+            "Visibility": "Visible",
+            "OneLineDescription": "Generate staves from spell books with repeatable tie-breaking.",
+            "LongDescription": "AI-generated adaptation of mrudat\u2019s StaffGenerator for Skyrim Special Edition. Uses the pinned upstream sources and consistent FormKey ordering. Requires Dragonborn and the project\u2019s original package versions.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Dragonborn.esm"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "Staffwright/Staffwright.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "Staffwright",
+      "Sha": "6f90cfe76924eb80c537ee9af2cb049b13c49e6f",
+      "LastUpdatedRunNumber": 60352
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
             "Nickname": "Static Patcher",
             "Visibility": "IncludeButHide",
             "OneLineDescription": "Makes items static",
@@ -8737,6 +8948,34 @@
       "Repository": "StealthOverhaul",
       "Sha": "6d1f6c399ebb8c54da4edc28c29c0c4f6f09af6d",
       "LastUpdatedRunNumber": 59142
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "Stone and Soil",
+            "Visibility": "Visible",
+            "OneLineDescription": "Give Northern Roads a separate Whiterun terrain texture.",
+            "LongDescription": "AI-generated compatibility patcher for Skyrim Special Edition. Give Northern Roads a separate Whiterun terrain texture. See the README for required sources and conflict handling.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Northern Roads.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "StoneAndSoil/StoneAndSoil.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "StoneAndSoil",
+      "Sha": "84287b2fa99436c4356ea75e74414a64d9934073",
+      "LastUpdatedRunNumber": 60352
     },
     {
       "Patchers": [
@@ -11578,6 +11817,14 @@
       "Repository": "VendorPriestNPCPatcher",
       "Sha": "3b859f47a257f32260525f786f57f7c459f8c147",
       "LastUpdatedRunNumber": 59146
+    },
+    {
+      "Patchers": [],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "VerensVisage",
+      "Sha": "589ac62b0641e810926338aae808c42a042788be",
+      "LastUpdatedRunNumber": 60352
     },
     {
       "Patchers": [
