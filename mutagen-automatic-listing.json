@@ -3039,8 +3039,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
       "User": "ShadowPandah",
       "Repository": "FormAnchor",
-      "Sha": "947942effa2b5d7d7effc2c79dd8ee3d9449c67a",
-      "LastUpdatedRunNumber": 60352
+      "Sha": "bedfd825ad5dcc745ffc7d226d6b212c538e3e3a",
+      "LastUpdatedRunNumber": 60356
     },
     {
       "Patchers": [
@@ -5170,8 +5170,8 @@
       "AvatarURL": "https://avatars.githubusercontent.com/u/42224588?s=40\u0026v=4",
       "User": "marthofdoom",
       "Repository": "MFO",
-      "Sha": "bee9fbb1d44789595bbc1fa53d51b58d1da8eb0f",
-      "LastUpdatedRunNumber": 60355
+      "Sha": "bf9399a8a4a6f88066c34da14cab45c3d0fbb995",
+      "LastUpdatedRunNumber": 60356
     },
     {
       "Patchers": [
@@ -5903,19 +5903,13 @@
           "IncludedLibraries": [
             "Skyrim"
           ]
-        },
-        {
-          "ProjectPath": "Tests/NPC Plugin Chooser 2.Tests.csproj",
-          "IncludedLibraries": [
-            "Skyrim"
-          ]
         }
       ],
       "AvatarURL": "https://avatars.githubusercontent.com/u/63175798?s=40\u0026v=4",
       "User": "Piranha91",
       "Repository": "NPC-Plugin-Chooser-2",
-      "Sha": "3ba1dbdac6e77dbf5cb8fd3a31ebaf07d52e3b8b",
-      "LastUpdatedRunNumber": 60352
+      "Sha": "4e0c7187f6eac828f6cc879d0653db787ceaaa91",
+      "LastUpdatedRunNumber": 60356
     },
     {
       "Patchers": [
@@ -11801,12 +11795,33 @@
       "LastUpdatedRunNumber": 59146
     },
     {
-      "Patchers": [],
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "Veren\u2019s Visage",
+            "Visibility": "Visible",
+            "OneLineDescription": "Keep the corrected face on Veren and the gear from Immersive Weapons.",
+            "LongDescription": "AI-generated Skyrim Special Edition patcher. Reads enabled NPC overrides, preserves unrelated fields and skips ambiguous conflicts. See the README for compatibility and testing.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Unofficial Skyrim Special Edition Patch.esp",
+              "Immersive Weapons.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "VerensVisage/VerensVisage.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
       "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
       "User": "ShadowPandah",
       "Repository": "VerensVisage",
-      "Sha": "589ac62b0641e810926338aae808c42a042788be",
-      "LastUpdatedRunNumber": 60352
+      "Sha": "4e471495e2b7abf387767320edccd0c1c0760d6d",
+      "LastUpdatedRunNumber": 60356
     },
     {
       "Patchers": [
