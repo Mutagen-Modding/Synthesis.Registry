@@ -7899,12 +7899,32 @@
       "LastUpdatedRunNumber": 59141
     },
     {
-      "Patchers": [],
+      "Patchers": [
+        {
+          "Customization": {
+            "Nickname": "Darker Weather Nights",
+            "Visibility": "Visible",
+            "OneLineDescription": "Darkens night-time Skyrim weather colors.",
+            "LongDescription": "Scales night-time WTHR and referenced VOLI color values using configurable multipliers.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [],
+            "TargetedReleases": [
+              "SkyrimSE",
+              "SkyrimVR",
+              "SkyrimSEGog"
+            ]
+          },
+          "ProjectPath": "DarkerWeatherNights/DarkerWeatherNights.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
       "AvatarURL": "https://avatars.githubusercontent.com/u/1075070?s=40\u0026v=4",
       "User": "vadimtrifonov",
       "Repository": "SkyrimDarkerWeatherNights",
-      "Sha": "188ab969a1858669628ed6d55a4c9fd07c38376e",
-      "LastUpdatedRunNumber": 60360
+      "Sha": "90a6a57519db76d665d66d31ad9a0df8c5d0dfc6",
+      "LastUpdatedRunNumber": 60367
     },
     {
       "Patchers": [
