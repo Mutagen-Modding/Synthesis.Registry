@@ -1456,6 +1456,41 @@
       "Patchers": [
         {
           "Customization": {
+            "Nickname": "Courage and Care",
+            "Visibility": "Visible",
+            "OneLineDescription": "Repair healing script bindings and Courage checks in Vokriinator Black\u2019s Odin and Apocalypse integrations.",
+            "LongDescription": "AI-generated Skyrim SE patcher for seven restoration effects and six illusion effects. Requires both Black integrations, Path of Sorcery, Odin with Vokrii compatibility and Apocalypse with Ordinator compatibility. Refuses unfamiliar conflicts. See the README for tested versions.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "Vokriinator Black.esp",
+              "Vokriinator Black - Odin patch.esp",
+              "Vokriinator Black - Apocalypse patch.esp",
+              "PathOfSorcery.esp",
+              "Odin - Skyrim Magic Overhaul.esp",
+              "Odin - Vokrii Compatibility Patch.esp",
+              "Apocalypse - Magic of Skyrim.esp",
+              "Apocalypse - Ordinator Compatibility Patch.esp"
+            ],
+            "TargetedReleases": [
+              "SkyrimSE"
+            ]
+          },
+          "ProjectPath": "CourageAndCare/CourageAndCare.csproj",
+          "IncludedLibraries": [
+            "Skyrim"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/1258711?s=40\u0026v=4",
+      "User": "ShadowPandah",
+      "Repository": "CourageAndCare",
+      "Sha": "8cfcdfbf0f2d21a6cda40f208a3dbfc2b2114d78",
+      "LastUpdatedRunNumber": 60381
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
             "Nickname": "craftingFurnitureEXP",
             "Visibility": "Visible",
             "OneLineDescription": "Adds Skill usage to furniture with predefined keywords.",
