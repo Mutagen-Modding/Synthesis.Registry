@@ -2421,6 +2421,35 @@
       "Patchers": [
         {
           "Customization": {
+            "Nickname": "FO4 Standalone Workbenches Patcher",
+            "Visibility": "Visible",
+            "OneLineDescription": "Routes crafting recipes across all Standalone Workbenches with optional ECO Redux unification.",
+            "LongDescription": "Re-routes Chemistry Station and misc crafting recipes (COBJ) across all Standalone Workbenches crafting keys\u2014including Holotape Station, Clothing, Electronics, Engineering, Explosives, Packaging, Paint, Produce, Manufacturing, Power Armor Plates, Ammunition, Armorsmith, Weaponsmith, and Utility\u2014while optionally keeping real chems on the Chemistry Station.\r\n\r\nIncludes an Equipment and Crafting Overhaul (ECO) Redux compatibility toggle that unifies ECO\u0027s Universal Workbench mode stations (FURN) and ECO crafting recipes onto the matching Standalone Workbenches crafting keys so both workbenches display the exact same recipe pool with zero duplicated COBJ records, and defensively fixes KWDA keyword ordering on SW benches if Dank_ECO-StandaloneWorkbenches.esp is active.",
+            "PreferredAutoVersioning": "Default",
+            "RequiredMods": [
+              "StandaloneWorkbenches.esl"
+            ],
+            "TargetedReleases": [
+              "Fallout4",
+              "Fallout4VR"
+            ]
+          },
+          "ProjectPath": "FO4-Standalone-Workbenches-Patcher/FO4-Standalone-Workbenches-Patcher.csproj",
+          "IncludedLibraries": [
+            "Fallout4"
+          ]
+        }
+      ],
+      "AvatarURL": "https://avatars.githubusercontent.com/u/375362956?s=40\u0026v=4",
+      "User": "AllieWays",
+      "Repository": "Fallout4-StandaloneWorkbenchesPatcher",
+      "Sha": "51d191f890c673680f6189e2e7ad4458d90cb9f6",
+      "LastUpdatedRunNumber": 60386
+    },
+    {
+      "Patchers": [
+        {
+          "Customization": {
             "Nickname": "Clarify",
             "Visibility": "Visible",
             "OneLineDescription": "Applies some Clarity settings to Weathers, Image Spaces and Lighting Templates",
